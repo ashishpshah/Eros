@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Slider</title>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Hero Slider -->
+  <div class="hero-section relative">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/hero-bg.jpg')">
+            <div class="hero-slide-text">
+              <p>Crafting Luxury Bathrooms with Design,<br> Global Quality & Sustainability.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/hero-bg2.jpg')">
+            <div class="hero-slide-text">
+              <p>Zero-Carbon Manufacturing,<br> Infinite Elegance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/hero-bg3.png')">
+            <div class="hero-slide-text">
+              <p>Made in Bharat,<br> Trusted Worldwide.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/EMILIA_ONE_PEICE_EWC&ARMIDA_ONE_PIECE_BASIN.jpg')">
+            <div class="hero-slide-text">
+              <p>Where Innovation Meets Aesthetic Perfection.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/slider5.jpg')">
+            <div class="hero-slide-text">
+              <p>Redefining Everyday Luxury. Crafted for Life.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="hero-slide" style="background-image: url('/images/home-1/slider6.jpg')">
+            <div class="hero-slide-text">
+              <p>Sculpting Tomorrow’s Bathrooms, Today.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Custom thumbnail buttons -->
+    <div class="custom-thumbnails">
+      <button><img src="/images/home-1/hero-bg.jpg" alt="Slide 1" loading="lazy"></button>
+      <button><img src="/images/home-1/hero-bg2.jpg" alt="Slide 2" loading="lazy"></button>
+      <button><img src="/images/home-1/hero-bg3.png" alt="Slide 3" loading="lazy"></button>
+      <button><img src="/images/home-1/EMILIA_ONE_PEICE_EWC&ARMIDA_ONE_PIECE_BASIN.jpg" alt="Slide 4" loading="lazy"></button>
+      <button><img src="/images/home-1/slider5.jpg" alt="Slide 5" loading="lazy"></button>
+      <button><img src="/images/home-1/slider6.jpg" alt="Slide 6" loading="lazy"></button>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    // Initialize Swiper
+    const swiper = new Swiper('.mySwiper', {
+      speed: 2000,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: true,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+    });
+
+    // Custom thumbnail buttons
+    document.querySelectorAll('.custom-thumbnails button').forEach((btn, index) => {
+      btn.addEventListener('click', () => swiper.slideTo(index));
+    });
+  </script>
+</body>
+</html>

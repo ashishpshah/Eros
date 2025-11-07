@@ -1,0 +1,126 @@
+﻿@font-face {
+    font-family: ElliotSans;
+    src: url('assets/fonts/ElliotSans-Regular.ttf') format("truetype");
+    font-weight: 400;
+    font-style: normal
+}
+
+@font-face {
+    font-family: ElliotSans;
+    src: url('assets/fonts/ElliotSans-Light.ttf') format("truetype");
+    font-weight: 300;
+    font-style: normal
+}
+
+@font-face {
+    font-family: ElliotSans;
+    src: url('assets/fonts/ElliotSans-Medium.ttf') format("truetype");
+    font-weight: 500;
+    font-style: normal
+}
+
+@font-face {
+    font-family: ElliotSans;
+    src: url('assets/fonts/ElliotSans-Bold.ttf') format("truetype");
+    font-weight: 700;
+    font-style: normal
+}
+
+body {
+    font-family: ElliotSans,sans-serif
+}
+
+.max-h-5 {
+    max-height: 5rem;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.max-h-3 {
+    max-height: 3rem;
+}
+
+.h-auto {
+    height: auto;
+}
+
+.hidden {
+    display: none;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+.main-menu .navbar-collapse > ul li a {
+    font-size: .875rem !important;
+    line-height: 1.25rem !important;
+    text-decoration: none !important;
+}
+
+.main-menu .navbar-collapse li ul {
+    top: 70% !important;
+    min-width: 200px !important;
+}
+
+.slider-item {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: flex-end; /* pushes content to bottom */
+}
+
+.slider-content {
+    position: absolute;
+    bottom: 90px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    text-align: center;
+}
+
+
+.about-item-three {
+    padding: 35px 40px;
+    background: white;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: 30px;
+    border-top: 3px solid var(--primary-color);
+    -webkit-box-shadow: 0px 4px 60px 0px rgba(0, 0, 0, 0.07);
+    box-shadow: 0px 4px 60px 0px rgba(0, 0, 0, 0.07);
+}
+
+    .about-item-three:after {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 0;
+        height: 0;
+        z-index: -1;
+        content: '';
+        border-right: 3px solid var(--primary-color);
+    }
+
+    .about-item-three:before {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 0;
+        z-index: -1;
+        content: '';
+        border-left: 3px solid var(--primary-color);
+    }
+
+
+.keen-slider-item {
+    width: 437px !important;
+}
